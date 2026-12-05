@@ -1,0 +1,30 @@
+{
+  "id": "naixxzy",
+  "name": "奶香香影视",
+  "version": "1.0.1",
+  "description": "奶香香影视（原奶香香资源）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 主备域名自动切换 · 片头去广告",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "naixxzy.com",
+    "www.naixxzy.com",
+    "naixxzy2.com",
+    "naixxzy7.com",
+    "naixxzy10.com",
+    "nxbfvod.com",
+    "bfkjnwevjvnxx.com",
+    "vostrely.com",
+    "guzwiayz.com",
+    "nxxzyimg.com",
+    "bossv8.com",
+    "macv10mb.com",
+    "*.m3u8",
+    "*.m3u8.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://naixxzy2.com",
+  "allowEmptyCatalog": true
+}
